@@ -36,7 +36,7 @@ Financial_assistantLLM/
 1. **Clone the Repository**
 
 ```bash
-git clone https://github.com/Financial_assistantLLM.git
+git clone https://github.com/mohamedaslam-dev/Financial_assistantLLM.git
 cd Financial_assistantLLM
 ```
 
