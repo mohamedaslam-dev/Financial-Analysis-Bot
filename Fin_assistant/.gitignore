@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded models
+models/
+*.bin
+*.safetensors
+*.pt
+*.pth
+
+# Vector database
+chroma_db/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

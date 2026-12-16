@@ -2,8 +2,6 @@
 
 A powerful AI-powered financial analysis assistant that can extract and analyze information from financial PDF documents. Built with Streamlit, ChromaDB, and the Deepseek AI model.
 
-
-
 ## 🌟 Features
 
 - **PDF Document Processing**: Extract text and financial tables from PDF files
@@ -36,12 +34,14 @@ Financial_assistantLLM/
 ### Installation
 
 1. **Clone the Repository**
+
 ```bash
-git clone https://github.com/Raseen005/Financial_assistantLLM.git
+git clone https://github.com/Financial_assistantLLM.git
 cd Financial_assistantLLM
 ```
 
 2. **Install Dependencies**
+
 ```bash
 pip install -r requirements.txt
 ```
@@ -49,11 +49,13 @@ pip install -r requirements.txt
 3. **Run the Application**
 
 **Option 1: Web Interface (Recommended)**
+
 ```bash
 streamlit run app.py
 ```
 
 **Option 2: Command Line Interface**
+
 ```bash
 python financial_chatbot.py
 ```
@@ -67,6 +69,7 @@ python financial_chatbot.py
 3. **Ask Questions**: Once processed, type your questions in the chat interface
 
 **Example Questions:**
+
 - "What was the company's revenue last year?"
 - "Show me the balance sheet details"
 - "Calculate the profit margin"
@@ -110,6 +113,7 @@ python financial_chatbot.py
 ### Model Settings
 
 The application automatically downloads and caches the Deepseek model locally. On first run, it will:
+
 - Check for internet connection
 - Download the model if not available locally
 - Cache the model in `./models/` directory for offline use
@@ -125,16 +129,19 @@ The application automatically downloads and caches the Deepseek model locally. O
 ### Common Issues
 
 **Model Download Fails:**
+
 - Check internet connection
 - Ensure sufficient disk space (~2GB for model)
 - Verify firewall settings
 
 **PDF Processing Errors:**
+
 - Verify PDF is not password protected
 - Ensure PDF contains extractable text (not scanned images)
 - Check PDF file integrity
 
 **Memory Issues:**
+
 - Close other memory-intensive applications
 - For large PDFs, ensure adequate RAM
 - Consider using CPU-only mode if GPU memory is limited
@@ -156,4 +163,3 @@ The application automatically downloads and caches the Deepseek model locally. O
 - "Show me the revenue growth trend"
 - "Calculate debt-to-equity ratio"
 ```
-
